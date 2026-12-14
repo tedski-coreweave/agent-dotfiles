@@ -38,6 +38,7 @@ invented peer ranking. Explicit review fanout may add the third leg above.
 | --- | --- |
 | `anthropic/claude-fable-5` | `openai-codex/gpt-5.6-sol` |
 | `anthropic/claude-fable-5-1` | `openai-codex/gpt-5.6-sol` |
+| `anthropic/claude-fable-5-2` | `openai-codex/gpt-5.6-sol` |
 | `anthropic/claude-haiku-4-5` | `openai-codex/gpt-5.6-luna` |
 | `anthropic/claude-haiku-4-5-20251001` | `openai-codex/gpt-5.6-luna` |
 | `anthropic/claude-haiku-5-5` | `openai-codex/gpt-5.6-luna` |
@@ -48,8 +49,6 @@ invented peer ranking. Explicit review fanout may add the third leg above.
 | `anthropic/claude-opus-4-8` | `openai-codex/gpt-5.6-sol` |
 | `anthropic/claude-opus-5` | `openai-codex/gpt-5.6-sol` |
 | `anthropic/claude-opus-5-5` | `openai-codex/gpt-5.6-sol` |
-| `anthropic/claude-sonnet-4-5` | `openai-codex/gpt-5.6-terra` |
-| `anthropic/claude-sonnet-4-5-20250929` | `openai-codex/gpt-5.6-terra` |
 | `anthropic/claude-sonnet-4-6` | `openai-codex/gpt-5.6-terra` |
 | `anthropic/claude-sonnet-5` | `openai-codex/gpt-5.6-terra` |
 | `anthropic/claude-sonnet-5-5` | `openai-codex/gpt-5.6-terra` |
@@ -61,6 +60,8 @@ invented peer ranking. Explicit review fanout may add the third leg above.
 | `openai-codex/gpt-5.6-terra` | `anthropic/claude-sonnet-5` |
 | `openai-codex/gpt-6-luna` | `anthropic/claude-sonnet-5` |
 | `openai-codex/gpt-6.1-terra` | `anthropic/claude-sonnet-5` |
+| `openai-codex/gpt-6.2-astra` | `anthropic/claude-opus-5` |
+| `openai-codex/gpt-6.2-sol` | `anthropic/claude-opus-5` |
 | `WandB-Inference/deepseek-ai/DeepSeek-V3.1` | `anthropic/claude-sonnet-5` |
 | `WandB-Inference/deepseek-ai/DeepSeek-V4-Flash-0731` | `anthropic/claude-sonnet-5` |
 | `WandB-Inference/deepseek-ai/DeepSeek-V4-Pro-0813` | `anthropic/claude-opus-5` |
@@ -119,6 +120,7 @@ selectable but are not automatic choices.
 | --- | --- | --- |
 | `anthropic/claude-fable-5` | routed | very large context analysis |
 | `anthropic/claude-fable-5-1` | alias | `anthropic/claude-fable-5` |
+| `anthropic/claude-fable-5-2` | parked | available, not yet routed |
 | `anthropic/claude-haiku-4-5` | routed | cheap helper chores; model-paired review |
 | `anthropic/claude-haiku-4-5-20251001` | alias | `anthropic/claude-haiku-4-5` |
 | `anthropic/claude-haiku-5-5` | routed | cheap helper chores; model-paired review |
@@ -129,8 +131,6 @@ selectable but are not automatic choices.
 | `anthropic/claude-opus-4-8` | parked | available, not yet routed |
 | `anthropic/claude-opus-5` | routed | long-horizon coding escalation; model-paired review |
 | `anthropic/claude-opus-5-5` | alias | `anthropic/claude-opus-5` |
-| `anthropic/claude-sonnet-4-5` | parked | available, not yet routed |
-| `anthropic/claude-sonnet-4-5-20250929` | alias | `anthropic/claude-sonnet-4-5` |
 | `anthropic/claude-sonnet-4-6` | parked | available, not yet routed |
 | `anthropic/claude-sonnet-5` | routed | daily driver; complementary native review |
 | `anthropic/claude-sonnet-5-5` | parked | available, not yet routed; one-million-token context |
@@ -142,6 +142,8 @@ selectable but are not automatic choices.
 | `openai-codex/gpt-5.6-terra` | routed | model-paired native review |
 | `openai-codex/gpt-6-luna` | parked | former daily driver; max thinking over-explored loose ends |
 | `openai-codex/gpt-6.1-terra` | routed | daily driver, experimental trial at medium thinking |
+| `openai-codex/gpt-6.2-astra` | parked | available, not yet routed |
+| `openai-codex/gpt-6.2-sol` | parked | available, not yet routed |
 | `WandB-Inference/deepseek-ai/DeepSeek-V3.1` | parked | available, not yet routed |
 | `WandB-Inference/deepseek-ai/DeepSeek-V4-Flash-0731` | parked | available, not yet routed; 262,144-token configured limit differs from V4 Flash |
 | `WandB-Inference/deepseek-ai/DeepSeek-V4-Pro-0813` | routed | very large context analysis; model-paired review |

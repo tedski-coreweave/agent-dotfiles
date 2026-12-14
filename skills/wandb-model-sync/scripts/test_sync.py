@@ -46,6 +46,20 @@ class TestSync(unittest.TestCase):
         self.assertEqual(errors, [])
         self.assertEqual(sync.changes([], models)["added"], ["x/y"])
 
+    def test_video_input_is_checked_but_not_advertised_to_pi(self):
+        modalities = ["text", "image", "video"]
+        model = {**M, "modalitiesInput": modalities}
+        dev_model = {**D["p"]["models"]["x/y"], "modalities": {"input": modalities}}
+        dev = {"p": {"models": {"x/y": dev_model}}}
+        models, errors = sync.reconcile({"data": [{"id": "x/y"}]}, {"models": [model]}, dev)
+        self.assertEqual(errors, [])
+        self.assertEqual(models[0]["input"], ["text", "image"])
+        _, errors = sync.reconcile({"data": [{"id": "x/y"}]}, {"models": [model]}, D)
+        self.assertTrue(any("catalog disagreement" in error for error in errors))
+        video_only = {**M, "modalitiesInput": ["video"]}
+        _, errors = sync.reconcile({"data": [{"id": "x/y"}]}, {"models": [video_only]}, dev)
+        self.assertIn("invalid input modalities:x/y", errors)
+
     def test_invalid_and_unmapped_block(self):
         _, errors = sync.reconcile(
             {"data": [{"id": "none"}, {"id": "x/y"}]},

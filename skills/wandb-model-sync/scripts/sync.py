@@ -83,7 +83,8 @@ def valid(model, dev):
     if (
         not isinstance(model["modalitiesInput"], list)
         or not model["modalitiesInput"]
-        or any(x not in ("text", "image") for x in model["modalitiesInput"])
+        or any(x not in ("text", "image", "video") for x in model["modalitiesInput"])
+        or not any(x in ("text", "image") for x in model["modalitiesInput"])
     ):
         return "invalid input modalities"
     if (
@@ -150,7 +151,7 @@ def reconcile(endpoint, catalog, dev):
             {
                 "id": key,
                 "name": m["label"],
-                "input": m["modalitiesInput"],
+                "input": [x for x in m["modalitiesInput"] if x in ("text", "image")],
                 "contextWindow": m["contextWindow"],
                 "maxTokens": d["limit"]["output"],
                 "reasoning": m["featureReasoning"],
