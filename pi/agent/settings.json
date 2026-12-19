@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.9.1",
+  "lastChangelogVersion": "1.10.0",
   "theme": "dark",
   "defaultProvider": "openai-codex",
   "defaultModel": "gpt-6.1-terra",
@@ -51,7 +51,7 @@
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-mcp-adapter\",\"scope\":\"user\"}": "7.0.1",
     "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
-    "{\"source\":\"npm:pi-powerline\",\"scope\":\"user\"}": "0.11.3"
+    "{\"source\":\"npm:pi-powerline\",\"scope\":\"user\"}": "0.11.4"
   },
   "deviceId": "2009575e-e57d-4ad8-9a37-f35a7602fcd8",
   "radiusIntroShown": true
