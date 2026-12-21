@@ -16,10 +16,12 @@ metadata in `pi/agent/models.json`.
 | Workload | Anthropic | OpenAI Codex | Devin | W&B Inference |
 | --- | --- | --- | --- | --- |
 | Daily driver | `anthropic/claude-sonnet-5`, medium | `openai-codex/gpt-6.1-terra`, medium | parked | `WandB-Inference/zai-org/GLM-5.2` |
-| Long-horizon coding escalation | `anthropic/claude-opus-5`, high/xhigh | `openai-codex/gpt-5.6-sol`, high | `devin/swe-1-7` | `WandB-Inference/moonshotai/Kimi-K2.7-Code`, `WandB-Inference/MiniMaxAI/MiniMax-M3` |
+| Long-horizon coding escalation | `anthropic/claude-opus-5`, high/xhigh | `openai-codex/gpt-5.6-sol`, high; `openai-codex/gpt-6.3-astra` (experimental) | `devin/swe-1-7` | `WandB-Inference/moonshotai/Kimi-K2.7-Code`, `WandB-Inference/MiniMaxAI/MiniMax-M3` |
 | Model-paired native review | `anthropic/claude-haiku-4-5`, `anthropic/claude-sonnet-5`, `anthropic/claude-opus-5` | `openai-codex/gpt-5.6-luna`, `openai-codex/gpt-5.6-terra`, `openai-codex/gpt-5.6-sol` | parked | `WandB-Inference/deepseek-ai/DeepSeek-V4-Pro-0813` |
 | Explicit third-leg review | — | — | — | `WandB-Inference/moonshotai/Kimi-K2.7-Code` |
 | Very large context analysis | `anthropic/claude-fable-5` | — | — | `WandB-Inference/deepseek-ai/DeepSeek-V4-Pro-0813` |
+| Large-context multimodal analysis | — | — | — | `WandB-Inference/Qwen/Qwen4-35B-A3B` (experimental) |
+| Large-context helper tasks | — | — | — | `WandB-Inference/deepseek-ai/DeepSeek-V4.1-Flash-1214` (experimental) |
 | Cheap helper chores | `anthropic/claude-haiku-4-5` | `openai-codex/gpt-5.6-luna` | parked | `WandB-Inference/openai/gpt-oss-120b` |
 
 The actual parent default lives in `pi/agent/settings.json`. This guide does
@@ -147,13 +149,13 @@ selectable but are not automatic choices.
 | `openai-codex/gpt-6.1-terra` | routed | daily driver, experimental trial at medium thinking |
 | `openai-codex/gpt-6.2-astra` | parked | available, not yet routed |
 | `openai-codex/gpt-6.2-sol` | parked | available, not yet routed |
-| `openai-codex/gpt-6.3-astra` | parked | available, not yet routed |
+| `openai-codex/gpt-6.3-astra` | routed | long-horizon coding escalation (experimental) |
 | `WandB-Inference/deepseek-ai/DeepSeek-V3.1` | parked | available, not yet routed |
 | `WandB-Inference/deepseek-ai/DeepSeek-V4-Flash-0731` | parked | available, not yet routed; 262,144-token configured limit differs from V4 Flash |
 | `WandB-Inference/deepseek-ai/DeepSeek-V4-Pro-0813` | routed | very large context analysis; model-paired review |
 | `WandB-Inference/deepseek-ai/DeepSeek-V4.1-Flash` | parked | available, not yet routed |
 | `WandB-Inference/deepseek-ai/DeepSeek-V4.1-Flash-1017` | parked | available, not yet routed |
-| `WandB-Inference/deepseek-ai/DeepSeek-V4.1-Flash-1214` | parked | available, not yet routed |
+| `WandB-Inference/deepseek-ai/DeepSeek-V4.1-Flash-1214` | routed | large-context helper tasks (experimental) |
 | `WandB-Inference/google/gemma-4-26B-A4B-it` | parked | available, not yet routed |
 | `WandB-Inference/google/gemma-4-31B-it` | parked | available, not yet routed |
 | `WandB-Inference/ibm-granite/granite-4.2-8b` | parked | available, not yet routed |
@@ -169,7 +171,7 @@ selectable but are not automatic choices.
 | `WandB-Inference/openai/gpt-oss-20b` | parked | available, not yet routed |
 | `WandB-Inference/Qwen/Qwen3.6-35B-A3B` | parked | available, not yet routed |
 | `WandB-Inference/Qwen/Qwen3.8-27B` | parked | available, not yet routed |
-| `WandB-Inference/Qwen/Qwen4-35B-A3B` | parked | available, not yet routed; one-million-token context |
+| `WandB-Inference/Qwen/Qwen4-35B-A3B` | routed | large-context multimodal analysis (experimental) |
 | `WandB-Inference/reflection/Beam-1.0-501B-A23B` | parked | available, not yet routed; one-million-token context |
 | `WandB-Inference/zai-org/GLM-5.2` | routed | daily driver |
 | `WandB-Inference/zai-org/GLM-5.3` | parked | available, not yet routed; one-million-token context |
