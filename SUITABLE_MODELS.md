@@ -184,9 +184,10 @@ selectable but are not automatic choices.
   `api.inference.wandb.ai`. Configured context and maximum-output values vary
   by model from 32,768 to 1,048,576 tokens. These are provider metadata, not
   measured usable limits.
-- Native Anthropic and OpenAI Codex models accept Pi thinking levels. The W&B
-  provider does not expose Pi reasoning-effort control, even when a model
-  reports reasoning support.
+- Native Anthropic and OpenAI Codex models accept Pi thinking levels. W&B
+  support varies by model. DeepSeek V4.1 Flash, 1017 and 1214 reject `minimal`
+  and `medium` with HTTP 400. The overrides in `pi/agent/models.json` hide
+  those levels. Pi rounds `minimal` up to `low` and `medium` up to `high`.
 - Long tool-heavy runs and deep-thinking workloads can behave differently on
   OpenAI-compatible serving. Prefer native providers until measured otherwise.
 

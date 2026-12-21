@@ -4,6 +4,26 @@
       "baseUrl": "https://api.inference.wandb.ai/v1",
       "api": "openai-completions",
       "apiKey": "!op read 'op://Employee/wandb_inference/credential'",
+      "modelOverrides": {
+        "deepseek-ai/DeepSeek-V4.1-Flash": {
+          "thinkingLevelMap": {
+            "minimal": null,
+            "medium": null
+          }
+        },
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+          "thinkingLevelMap": {
+            "minimal": null,
+            "medium": null
+          }
+        },
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214": {
+          "thinkingLevelMap": {
+            "minimal": null,
+            "medium": null
+          }
+        }
+      },
       "models": [
         {
           "id": "MiniMaxAI/MiniMax-M3",
