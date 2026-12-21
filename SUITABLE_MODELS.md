@@ -62,11 +62,13 @@ invented peer ranking. Explicit review fanout may add the third leg above.
 | `openai-codex/gpt-6.1-terra` | `anthropic/claude-sonnet-5` |
 | `openai-codex/gpt-6.2-astra` | `anthropic/claude-opus-5` |
 | `openai-codex/gpt-6.2-sol` | `anthropic/claude-opus-5` |
+| `openai-codex/gpt-6.3-astra` | `anthropic/claude-opus-5` |
 | `WandB-Inference/deepseek-ai/DeepSeek-V3.1` | `anthropic/claude-sonnet-5` |
 | `WandB-Inference/deepseek-ai/DeepSeek-V4-Flash-0731` | `anthropic/claude-sonnet-5` |
 | `WandB-Inference/deepseek-ai/DeepSeek-V4-Pro-0813` | `anthropic/claude-opus-5` |
 | `WandB-Inference/deepseek-ai/DeepSeek-V4.1-Flash` | `anthropic/claude-sonnet-5` |
 | `WandB-Inference/deepseek-ai/DeepSeek-V4.1-Flash-1017` | `anthropic/claude-sonnet-5` |
+| `WandB-Inference/deepseek-ai/DeepSeek-V4.1-Flash-1214` | `anthropic/claude-sonnet-5` |
 | `WandB-Inference/google/gemma-4-26B-A4B-it` | `anthropic/claude-sonnet-5` |
 | `WandB-Inference/google/gemma-4-31B-it` | `anthropic/claude-sonnet-5` |
 | `WandB-Inference/ibm-granite/granite-4.2-8b` | `anthropic/claude-sonnet-5` |
@@ -82,6 +84,7 @@ invented peer ranking. Explicit review fanout may add the third leg above.
 | `WandB-Inference/openai/gpt-oss-20b` | `anthropic/claude-haiku-4-5` |
 | `WandB-Inference/Qwen/Qwen3.6-35B-A3B` | `anthropic/claude-sonnet-5` |
 | `WandB-Inference/Qwen/Qwen3.8-27B` | `anthropic/claude-sonnet-5` |
+| `WandB-Inference/Qwen/Qwen4-35B-A3B` | `anthropic/claude-sonnet-5` |
 | `WandB-Inference/reflection/Beam-1.0-501B-A23B` | `anthropic/claude-opus-5` |
 | `WandB-Inference/zai-org/GLM-5.2` | `anthropic/claude-sonnet-5` |
 | `WandB-Inference/zai-org/GLM-5.3` | `anthropic/claude-sonnet-5` |
@@ -144,11 +147,13 @@ selectable but are not automatic choices.
 | `openai-codex/gpt-6.1-terra` | routed | daily driver, experimental trial at medium thinking |
 | `openai-codex/gpt-6.2-astra` | parked | available, not yet routed |
 | `openai-codex/gpt-6.2-sol` | parked | available, not yet routed |
+| `openai-codex/gpt-6.3-astra` | parked | available, not yet routed |
 | `WandB-Inference/deepseek-ai/DeepSeek-V3.1` | parked | available, not yet routed |
 | `WandB-Inference/deepseek-ai/DeepSeek-V4-Flash-0731` | parked | available, not yet routed; 262,144-token configured limit differs from V4 Flash |
 | `WandB-Inference/deepseek-ai/DeepSeek-V4-Pro-0813` | routed | very large context analysis; model-paired review |
 | `WandB-Inference/deepseek-ai/DeepSeek-V4.1-Flash` | parked | available, not yet routed |
 | `WandB-Inference/deepseek-ai/DeepSeek-V4.1-Flash-1017` | parked | available, not yet routed |
+| `WandB-Inference/deepseek-ai/DeepSeek-V4.1-Flash-1214` | parked | available, not yet routed |
 | `WandB-Inference/google/gemma-4-26B-A4B-it` | parked | available, not yet routed |
 | `WandB-Inference/google/gemma-4-31B-it` | parked | available, not yet routed |
 | `WandB-Inference/ibm-granite/granite-4.2-8b` | parked | available, not yet routed |
@@ -164,6 +169,7 @@ selectable but are not automatic choices.
 | `WandB-Inference/openai/gpt-oss-20b` | parked | available, not yet routed |
 | `WandB-Inference/Qwen/Qwen3.6-35B-A3B` | parked | available, not yet routed |
 | `WandB-Inference/Qwen/Qwen3.8-27B` | parked | available, not yet routed |
+| `WandB-Inference/Qwen/Qwen4-35B-A3B` | parked | available, not yet routed; one-million-token context |
 | `WandB-Inference/reflection/Beam-1.0-501B-A23B` | parked | available, not yet routed; one-million-token context |
 | `WandB-Inference/zai-org/GLM-5.2` | routed | daily driver |
 | `WandB-Inference/zai-org/GLM-5.3` | parked | available, not yet routed; one-million-token context |
